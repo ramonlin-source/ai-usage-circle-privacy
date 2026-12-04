@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://ramonlin-source.github.io/ai-usage-circle-privacy/sitemap.xml
